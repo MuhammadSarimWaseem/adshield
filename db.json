@@ -1,0 +1,89 @@
+{
+  "logs": [
+    {
+      "ip": "198.51.100.42",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "referrer": "https://fmhy.net/",
+      "fingerprint": "sim_fp_custom_1985110042",
+      "source": "Direct",
+      "riskScore": 6,
+      "layer": "Safe Traffic",
+      "verdict": "Allowed",
+      "explanation": "SHAP Explanation: Normal Organic Behavior. Dwell time is 46s with normal scrolling (45% depth). Navigation speed and page interactions align with typical human purchasing patterns.",
+      "behavior": {
+        "dwellTime": 46,
+        "scrollDepth": 45,
+        "clickCount": 1,
+        "cartAdded": true
+      },
+      "id": "log_dfwfwp26d",
+      "timestamp": "2026-07-20T15:38:51.218Z"
+    },
+    {
+      "ip": "198.51.100.42",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "referrer": "https://ebuzz.world/classic/",
+      "fingerprint": "sim_fp_custom_1985110042",
+      "source": "Direct",
+      "riskScore": 6,
+      "layer": "Safe Traffic",
+      "verdict": "Allowed",
+      "explanation": "SHAP Explanation: Normal Organic Behavior. Dwell time is 39s with normal scrolling (45% depth). Navigation speed and page interactions align with typical human purchasing patterns.",
+      "behavior": {
+        "dwellTime": 39,
+        "scrollDepth": 45,
+        "clickCount": 1,
+        "cartAdded": true
+      },
+      "id": "log_8f1o1gi1u",
+      "timestamp": "2026-07-20T15:35:06.749Z"
+    },
+    {
+      "ip": "198.51.100.42",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "referrer": "https://claude.ai/",
+      "fingerprint": "sim_fp_custom_1985110042",
+      "source": "Direct",
+      "riskScore": 6,
+      "layer": "Safe Traffic",
+      "verdict": "Allowed",
+      "explanation": "SHAP Explanation: Normal Organic Behavior. Dwell time is 11s with normal scrolling (45% depth). Navigation speed and page interactions align with typical human purchasing patterns.",
+      "behavior": {
+        "dwellTime": 11,
+        "scrollDepth": 45,
+        "clickCount": 1,
+        "cartAdded": true
+      },
+      "id": "log_iqc6bbznn",
+      "timestamp": "2026-07-20T15:34:06.840Z"
+    },
+    {
+      "ip": "198.51.100.42",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "referrer": "https://google.com",
+      "fingerprint": "sim_fp_custom_1985110042",
+      "source": "Google Ads",
+      "riskScore": 18,
+      "layer": "Safe Traffic",
+      "verdict": "Allowed",
+      "explanation": "SHAP Explanation: Normal Organic Behavior. Dwell time is 17s with normal scrolling (45% depth). Navigation speed and page interactions align with typical human purchasing patterns.",
+      "behavior": {
+        "dwellTime": 17,
+        "scrollDepth": 45,
+        "clickCount": 3,
+        "cartAdded": true
+      },
+      "id": "log_amegh1yqi",
+      "timestamp": "2026-07-20T15:32:36.897Z"
+    }
+  ],
+  "exclusions": [],
+  "settings": {
+    "googleAdsSyncEnabled": true,
+    "alertEmailEnabled": true,
+    "alertEmailAddress": "admin@mystore.com",
+    "alertWhatsappEnabled": false,
+    "alertWhatsappNumber": "+15550199",
+    "fraudThreshold": 70
+  }
+}
